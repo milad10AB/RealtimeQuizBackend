@@ -193,3 +193,4 @@ pytest tests/
 - Player disconnections are handled gracefully
 - Game state is maintained in Redis for fast access
 - Final results are persisted to PostgreSQL for analytics
+# RealtimeQuizBackend
